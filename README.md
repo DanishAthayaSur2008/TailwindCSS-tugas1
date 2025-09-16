@@ -248,15 +248,8 @@ MIT License - bebas digunakan untuk project apapun!
 
 ---
 
-**Dibuat dengan ❤️ untuk tugas TailwindCSS exploration**
+**Dibuat dengan 💵 untuk tugas TailwindCSS exploration**
 
-*Semoga cepat sembuh dan selamat mengerjakan tugas! Jangan lupa screenshot hasilnya untuk README ya! 🙏*
-
-### 💡 Tips untuk Screenshot:
-1. Buka di browser (Chrome/Firefox)
-2. Tekan F12 untuk dev tools
-3. Toggle device toolbar untuk mobile view
-4. Screenshot di berbagai breakpoints
-5. Capture animasi dengan screen recording tools
+<img src="gamar.png" width="200" height="150">
 
 **Happy Coding! 🚀**
